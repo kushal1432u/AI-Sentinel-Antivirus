@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-electron
+*.log
+.DS_Store
+.env
+.vite
+.vscode
+nul
+quarantine/*
+!quarantine/.gitkeep
+database/*.json
+!database/schema.json

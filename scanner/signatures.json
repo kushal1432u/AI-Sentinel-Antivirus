@@ -1,0 +1,20 @@
+{
+  "eicar_test": {
+    "name": "EICAR Test Virus",
+    "pattern": "EICAR-STANDARD-ANTIVIRUS-TEST-FILE",
+    "type": "test",
+    "severity": "high"
+  },
+  "eicar_com": {
+    "name": "EICAR Test File (COM)",
+    "pattern": "X5O!P%@AP[4\\PZX54(P^)7CC)7}$",
+    "type": "test",
+    "severity": "high"
+  },
+  "已知恶意代码测试": {
+    "name": "Known Malware Test Signature",
+    "pattern": "已知恶意代码",
+    "type": "test",
+    "severity": "critical"
+  }
+}

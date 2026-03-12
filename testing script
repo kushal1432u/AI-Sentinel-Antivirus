@@ -1,0 +1,16 @@
+TO Test Real time 
+https://secure.eicar.org/eicar.com    //need to downaldo this virus
+ 
+
+To Test Ransom Ware Protection
+for /L %i in (1,1,20) do echo test > file%i.txt   //it will create 20 fils automaticly
+
+To Test Network Protection
+http://malware-test.com
+
+
+To Test Camera Protection
+reg add HKCU\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\webcam /v LastUsedTimeStart /t REG_QWORD /d 1 /f
+
+To Test USB
+Just cunnect USB 
